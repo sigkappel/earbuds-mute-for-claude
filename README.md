@@ -10,6 +10,23 @@ Outside a Claude call, the volume buttons work as normal.
 
 > Earbuds Mute for Claude is an unofficial, independent app. It is not made by or affiliated with Anthropic.
 
+## The problem it solves
+
+Claude's voice mode is great for hands-free use: phone in your pocket, earbuds in, talking to Claude while you walk, work out at the gym or go shopping.
+
+But the earbud mic hears everything around you, not only you. In a busy place, other people's conversations get picked up, and their words end up in your transcript. This happens most when you are not talking: while Claude is thinking, while you listen to its answer, or while you stop to think.
+
+The fix is to mute the mic when you have nothing to say. Claude has a Mute button, but it is on the phone screen. To use it, you must take the phone out of your pocket, unlock it and find the call. That is not hands-free.
+
+The mute button on your earbuds does not help. In a Claude call, earbuds keep that press to themselves, so Claude still hears you and everyone near you.
+
+Earbuds Mute for Claude puts Claude's Mute button on your earbuds:
+
+- The phone stays in your pocket.
+- A quick volume down and up mutes Claude. You hear "Mic off".
+- The same pattern again unmutes Claude when you are ready to talk. You hear "Mic on".
+- Only your own words go into the conversation.
+
 ## Why the volume buttons
 
 In a voice call, Bluetooth headphones switch to call mode (the Hands-Free Profile). In call mode, most headphones keep the play/pause button press to themselves: the built-in "mute" of the headphones does not tell the phone, and Claude still hears you. The volume buttons are different. Headphones send each volume step to the phone as a standard command, so an app can see them.

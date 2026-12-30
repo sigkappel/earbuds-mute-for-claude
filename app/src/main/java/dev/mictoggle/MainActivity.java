@@ -31,7 +31,7 @@ public class MainActivity extends Activity {
         root.setPadding(pad, pad * 2, pad, pad);
 
         TextView title = new TextView(this);
-        title.setText("Mic Toggle");
+        title.setText("Headset Mute for Claude");
         title.setTextSize(26);
         title.setTypeface(Typeface.DEFAULT_BOLD);
         root.addView(title);
@@ -53,7 +53,7 @@ public class MainActivity extends Activity {
         help.setText("How to use\n\n"
                 + "In a Claude voice call, press the headphone volume down and then up "
                 + "(or up and then down) within 1.5 seconds.\n\n"
-                + "Mic Toggle presses Mute or Unmute on Claude's call notification. "
+                + "The app presses Mute or Unmute on Claude's call notification. "
                 + "You hear \"Mic off\" or \"Mic on\", and the phone buzzes: two buzzes for muted, one for listening.\n\n"
                 + "Outside a Claude call, the volume buttons work as normal.");
         root.addView(help);
@@ -75,7 +75,7 @@ public class MainActivity extends Activity {
                 new ComponentName(this, ClaudeListener.class));
         status.setText(on
                 ? "Ready: notification access is on."
-                : "Not ready: turn on notification access for Mic Toggle.");
+                : "Not ready: turn on notification access for this app.");
         accessBtn.setEnabled(!on);
     }
 }

@@ -4,7 +4,7 @@
     <uses-permission android:name="android.permission.VIBRATE" />
 
     <application
-        android:label="Headset Mute for Claude"
+        android:label="Earbuds Mute for Claude"
         android:icon="@mipmap/ic_launcher"
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
         android:allowBackup="false">
@@ -22,7 +22,7 @@
         <service
             android:name=".ClaudeListener"
             android:exported="true"
-            android:label="Headset Mute for Claude"
+            android:label="Earbuds Mute for Claude"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService" />

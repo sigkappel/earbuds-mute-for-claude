@@ -1,14 +1,14 @@
-# Claude Voice Mute for Headphones
+# Earbuds Mute for Claude
 
-<img src="docs/icon.png" width="96" align="right" alt="Headset Mute for Claude icon">
+<img src="docs/icon.png" width="96" align="right" alt="Earbuds Mute for Claude icon">
 
-**Headset Mute for Claude** (formerly Mic Toggle) lets you mute and unmute a Claude voice mode conversation on Android from your Bluetooth headphones or earbuds.
+**Earbuds Mute for Claude** (formerly Mic Toggle) lets you mute and unmute a Claude voice mode conversation on Android from your Bluetooth headphones or earbuds.
 
 In a Claude voice call, press **volume down and then volume up** (or up and then down) on your headphones within 1.5 seconds. The app presses **Mute** or **Unmute** on Claude's call notification. You hear "Mic off" or "Mic on" in your headphones, and the phone buzzes: two buzzes for muted, one for listening. The volume ends at the level where it started.
 
 Outside a Claude call, the volume buttons work as normal.
 
-> Headset Mute for Claude is an unofficial, independent app. It is not made by or affiliated with Anthropic.
+> Earbuds Mute for Claude is an unofficial, independent app. It is not made by or affiliated with Anthropic.
 
 ## Why the volume buttons
 
@@ -31,13 +31,13 @@ Other headphones and earbuds (AirPods, Galaxy Buds and others) should work if th
 
 ## Install
 
-1. Download `HeadsetMuteForClaude.apk` from the [latest release](../../releases/latest).
+1. Download `EarbudsMuteForClaude.apk` from the [latest release](../../releases/latest).
 2. Open the file on your phone and install it. If Android asks, allow installs from that app.
-3. Open Headset Mute for Claude and tap **Open notification access settings**.
-4. Tap **Headset Mute for Claude** and turn on **Allow notification access**.
+3. Open Earbuds Mute for Claude and tap **Open notification access settings**.
+4. Tap **Earbuds Mute for Claude** and turn on **Allow notification access**.
 5. Go back to the app. The screen says **Ready**.
 
-If the switch in step 4 is grey, Android blocks the setting for apps installed from a downloaded file. Open **Settings > Apps > Headset Mute for Claude**, tap the **⋮** menu, and tap **Allow restricted settings**. Then do step 4 again.
+If the switch in step 4 is grey, Android blocks the setting for apps installed from a downloaded file. Open **Settings > Apps > Earbuds Mute for Claude**, tap the **⋮** menu, and tap **Allow restricted settings**. Then do step 4 again.
 
 You do not need to keep the app open. Android keeps the notification listener running.
 

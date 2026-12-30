@@ -31,7 +31,7 @@ public class MainActivity extends Activity {
         root.setPadding(pad, pad * 2, pad, pad);
 
         TextView title = new TextView(this);
-        title.setText("Headset Mute for Claude");
+        title.setText("Earbuds Mute for Claude");
         title.setTextSize(26);
         title.setTypeface(Typeface.DEFAULT_BOLD);
         root.addView(title);
